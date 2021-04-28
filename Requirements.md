@@ -1,6 +1,6 @@
 ## 🚃 Front-end
 
- # Bare-minimum
+ ### Bare-minimum
 - 최소 페이지
     - 로그인 페이지 
     - 회원가입 페이지
@@ -16,13 +16,13 @@
     - 일별 정렬 기능
     - 비밀번호 및 닉네임 변경 기능
 
-# Advanced 
+### Advanced 
 - 월별 정렬 기능
 - 이모지 추가 + 이모지별로 정렬 기능
 - 사진 추가 기능
 - 개인정보 수정 기능
 
-# Nightmare 
+### Nightmare 
 - 특정 단어 검색 기능
 - 테마 기능
 - 설정 페이지
@@ -30,7 +30,7 @@
 
 ## 🏠 Back-end
 
-# Bare-minimum 
+### Bare-minimum 
 - DB 설계 (+ 스키마 작성)
 - CRUD 연결 (라우트 설정)
     - 로그인 로직 (POST)
@@ -47,5 +47,5 @@
 - 토큰을 이용한 인증권한 구현
 - API 문서 작성
 
-# Advanced 
+### Advanced 
 - 소셜로그인 구현
