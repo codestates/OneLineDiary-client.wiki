@@ -1,5 +1,5 @@
 <details>
-<summary>2021.04.28 회고</summary>
+<summary>2021.04.29 회고</summary>
 <div markdown="1">
 
 ### 😮 김원호
@@ -79,7 +79,7 @@
 
 
 <details>
-<summary>2021.04.29 회고</summary>
+<summary>2021.04.30 회고</summary>
 <div markdown="2">
 
 ### 😮 김원호
@@ -159,7 +159,7 @@
 
 
 <details>
-<summary>2021.04.30 회고</summary>
+<summary>2021.05.01 회고</summary>
 <div markdown="3">
 
 ### 😮 김원호
@@ -239,7 +239,7 @@
 
 
 <details>
-<summary>2021.05.01 회고</summary>
+<summary>2021.05.02 회고</summary>
 <div markdown="4">
 
 ### 😮 김원호
@@ -319,7 +319,7 @@
 
 
 <details>
-<summary>2021.05.02 회고</summary>
+<summary>2021.05.03 ​회고</summary>
 <div markdown="5">
 
 ### 😮 김원호
@@ -399,7 +399,7 @@
 
 
 <details>
-<summary>2021.05.03 ​회고</summary>
+<summary>2021.05.04 ​회고</summary>
 <div markdown="6">
 
 ### 😮 김원호
@@ -479,7 +479,7 @@
 
 
 <details>
-<summary>2021.05.04 ​회고</summary>
+<summary>2021.05.05 ​회고</summary>
 <div markdown="7">
 
 ### 😮 김원호
@@ -559,7 +559,7 @@
 
 
 <details>
-<summary>2021.05.05 ​회고</summary>
+<summary>2021.05.06 ​회고</summary>
 <div markdown="8">
 
 ### 😮 김원호
@@ -639,88 +639,8 @@
 
 
 <details>
-<summary>2021.05.06 ​회고</summary>
-<div markdown="9">
-
-### 😮 김원호
-
-**Fact : 주요 사건에서 내가 취한 행동을 객관적으로 서술한다**
-- 여기에 작성
-
-**Feeling : 그때 느꼈던 기분을 간략히 정리한다**
-- 여기에 작성
-
-**Finding : 사건에서 얻은 교훈을 적는다**
-- 여기에 작성
-
-**Future action : 그래서 내가 앞으로 취할 행동을 미래형으로 적는다**
-- 여기에 작성
-
-**Feedback : 다른 팀원이 적은 위의 글들에 의견, 응원, 조언 등을 남긴다**
-- 여기에 작성
-
-
-### 😎 경미래
-
-**Fact : 주요 사건에서 내가 취한 행동을 객관적으로 서술한다**
-- 여기에 작성
-
-**Feeling : 그때 느꼈던 기분을 간략히 정리한다**
-- 여기에 작성
-
-**Finding : 사건에서 얻은 교훈을 적는다**
-- 여기에 작성
-
-**Future action : 그래서 내가 앞으로 취할 행동을 미래형으로 적는다**
-- 여기에 작성
-
-**Feedback : 다른 팀원이 적은 위의 글들에 의견, 응원, 조언 등을 남긴다**
-- 여기에 작성
-
-
-### 🧐 김민성
-
-**Fact : 주요 사건에서 내가 취한 행동을 객관적으로 서술한다**
-- 여기에 작성
-
-**Feeling : 그때 느꼈던 기분을 간략히 정리한다**
-- 여기에 작성
-
-**Finding : 사건에서 얻은 교훈을 적는다**
-- 여기에 작성
-
-**Future action : 그래서 내가 앞으로 취할 행동을 미래형으로 적는다**
-- 여기에 작성
-
-**Feedback : 다른 팀원이 적은 위의 글들에 의견, 응원, 조언 등을 남긴다**
-- 여기에 작성
-
-
-### 😁 이근화
-
-**Fact : 주요 사건에서 내가 취한 행동을 객관적으로 서술한다**
-- 여기에 작성
-
-**Feeling : 그때 느꼈던 기분을 간략히 정리한다**
-- 여기에 작성
-
-**Finding : 사건에서 얻은 교훈을 적는다**
-- 여기에 작성
-
-**Future action : 그래서 내가 앞으로 취할 행동을 미래형으로 적는다**
-- 여기에 작성
-
-**Feedback : 다른 팀원이 적은 위의 글들에 의견, 응원, 조언 등을 남긴다**
-- 여기에 작성
-
-</div>
-</details>
-
-
-
-<details>
 <summary>2021.05.07 ​회고</summary>
-<div markdown="10">
+<div markdown="9">
 
 ### 😮 김원호
 
