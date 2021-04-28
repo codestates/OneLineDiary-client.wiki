@@ -1,2 +1,2 @@
-![DB Schema](https://www.notion.so/wiki-aafc305194964582bb265f25b597459d#08620c36b9e142378a92f998442f64aa)
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/3eb4ef63-beb9-4fab-bb74-d2fc47fb111d/_2021-04-27__1.25.45.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210428%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210428T120759Z&X-Amz-Expires=86400&X-Amz-Signature=10b672ee843fd6c66a42b1d61b94f140507e12881fe5d339b743d9cffde6f8c7&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22_2021-04-27__1.25.45.png%22)
 [URL](https://www.notion.so/wiki-aafc305194964582bb265f25b597459d#5122bd709dbf4177b706a6bd012de97e)
