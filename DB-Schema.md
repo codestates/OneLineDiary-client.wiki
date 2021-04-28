@@ -1,2 +1,2 @@
-![](https://www.notion.so/wiki-aafc305194964582bb265f25b597459d#08620c36b9e142378a92f998442f64aa)
-https://www.notion.so/wiki-aafc305194964582bb265f25b597459d#5122bd709dbf4177b706a6bd012de97e
+![DB Schema](https://www.notion.so/wiki-aafc305194964582bb265f25b597459d#08620c36b9e142378a92f998442f64aa)
+[URL](https://www.notion.so/wiki-aafc305194964582bb265f25b597459d#5122bd709dbf4177b706a6bd012de97e)
