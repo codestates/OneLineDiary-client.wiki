@@ -1,4 +1,4 @@
-# Team O.L.D
+# O.L.D
 
 ### 김원호 | Front-end <img src="http://img.shields.io/badge/-GitHub-181717?style=flat&logo=GitHub&link=https://github.com/Hodukim"> <img src="http://img.shields.io/badge/-velog-44DFB2?style=flat&logo=velog&link=https://velog.io/@wonho0803">
 
