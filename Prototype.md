@@ -1,6 +1,6 @@
 ## Login
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/6319d47f-5bfd-4dfb-ad4d-8e3f8ffac235/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210428%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210428T121128Z&X-Amz-Expires=86400&X-Amz-Signature=eea60c5bb6a0e9d1c75613a9c24533a60007107497ffb0d192d0e195b52762ac&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
-##SignUp
+## SignUp
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/e2ed22f5-c745-4f04-9923-9abb3f310e2e/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210428%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210428T121145Z&X-Amz-Expires=86400&X-Amz-Signature=b641352ca79e864c01a96ebb9751476a9f531c6809d115b0810f399260b291b2&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
 
 
