@@ -1,4 +1,4 @@
-### Front-end
+## 🚃 Front-end
 
 **bare-minimum**
 - 최소 페이지
@@ -27,7 +27,7 @@
 - 설정 페이지
 
 
-### Back-end
+## 🏠 Back-end
 
 **bare-minimum**
 - DB 설계 (스키마 작성, `env` 작성)
