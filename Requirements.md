@@ -1,6 +1,6 @@
 ## 🚃 Front-end
 
-** Bare-minimum
+ # Bare-minimum
 - 최소 페이지
     - 로그인 페이지 
     - 회원가입 페이지
