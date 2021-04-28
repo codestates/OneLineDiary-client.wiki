@@ -1,6 +1,6 @@
 # O.L.D
 
-### 김원호 | Front-end <a href="https://instagram.com/alpox.dev"><img src="http://img.shields.io/badge/-GitHub-181717?style=flat&logo=GitHub&link=https://github.com/Hodukim"></a> <a href="https://instagram.com/alpox.dev"> <img src="http://img.shields.io/badge/-velog-44DFB2?style=flat&logo=velog&link=https://velog.io/@wonho0803">
+### 김원호 | Front-end <a href="https://github.com/Hodukim"><img src="http://img.shields.io/badge/-GitHub-181717?style=flat&logo=GitHub&link=https://github.com/Hodukim"></a> <a href="https://velog.io/@wonho0803"> <img src="http://img.shields.io/badge/-velog-44DFB2?style=flat&logo=velog&link=https://velog.io/@wonho0803">
 </a>
 
 - 프로젝트 이후 회고 내용
