@@ -1,1 +1,1 @@
-![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/60af1fa2-573a-4257-b0ad-ec3bc9b06a35/oneline_diary.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210506%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210506T152443Z&X-Amz-Expires=86400&X-Amz-Signature=dd3ade9562ff799175038d53e2f21725a48256014918493fd20c898156e96fa1&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22oneline_diary.png%22)
+![stack](https://user-images.githubusercontent.com/72856436/122177232-60eb2d00-cec0-11eb-9bc8-a2b02f215153.png)
